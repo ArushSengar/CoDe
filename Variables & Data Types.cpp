@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-/*
+
     //dataType varableName = value
     //number, char
 
@@ -14,19 +14,17 @@ int main() {
     int sum = firstNumber+secondNumber;
 
     cout << "sum: " << sum;
-*/
+
 
 // Naming Convention, Identifiers, Literals
-/*
+
     const int  num1 = 20; //Constant value.
     int num2 = 20;
     num2 = 30;
 
     cout << num1+num2;
-*/
 
-// Data Types
-/* 
+// Data Types 
     int i = 9;
     long l = 9876876;
     float f = 12.5;
@@ -41,11 +39,11 @@ int main() {
     cout << "Double =" << d <<"\n";
     cout << "Char =" << ch <<"\n";
     cout << "Boolean =" << b <<"\n";
-*/
-// sizeof Operator
-    double d = 3.22;
 
-    cout << sizeof(d) << "\n";
+// sizeof Operator
+    double g = 3.22;
+
+    cout << sizeof(g) << "\n";
 
     return 0;
 }
